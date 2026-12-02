@@ -39,6 +39,10 @@ InfraImpact werkt conform: Bepalingsmethode Milieuprestatie Bouwwerken, NEN-EN 1
 - MKI-berekening voor je inschrijving: https://www.infraimpact.nl/diensten/mki-aanbesteding/
 - MKI-score verlagen: https://www.infraimpact.nl/kennisbank/mki-score-verlagen/
 - MKI verplicht vanaf 2027 (wetsvoorstel milieuprestatie GWW): https://www.infraimpact.nl/kennisbank/mki-verplicht-2027/
+- A2-weegset en MKI-protocol 5.0: https://www.infraimpact.nl/kennisbank/a2-weegset-mki/
+- MKI-berekening laten controleren (second opinion): https://www.infraimpact.nl/kennisbank/mki-berekening-controleren/
+- MKI na gunning aantonen: https://www.infraimpact.nl/kennisbank/mki-controle-na-gunning/
+- Wat is een goede MKI-score: https://www.infraimpact.nl/kennisbank/goede-mki-score/
 
 ## Contact
 

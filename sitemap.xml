@@ -226,4 +226,28 @@
     <priority>0.7</priority>
     <lastmod>2026-12-02</lastmod>
   </url>
+  <url>
+    <loc>https://www.infraimpact.nl/kennisbank/a2-weegset-mki/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/kennisbank/mki-berekening-controleren/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/kennisbank/mki-controle-na-gunning/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/kennisbank/goede-mki-score/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
 </urlset>
