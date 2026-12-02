@@ -203,14 +203,7 @@
   <meta property="og:image" content="https://www.infraimpact.nl/brand_assets/infra_impact.png" />
   <meta property="og:locale" content="nl_NL" />
   <meta property="og:site_name" content="InfraImpact" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0EC03F60S"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-D0EC03F60S');
-  </script>
+  <script>/* ga-consent-v1: GA4 laadt pas na toestemming */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}function iiLoadGA(){if(window.iiGA)return;window.iiGA=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-D0EC03F60S';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-D0EC03F60S');}try{if(localStorage.getItem('cookie_consent')==='accepted')iiLoadGA();}catch(e){}</script>
   <script>/* lead-tracking-v1: mail- en telefoonklikken naar GA4 */document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"],a[href^="tel:"]'):null;if(!a||typeof gtag!=='function')return;var h=a.getAttribute('href');var tel=h.indexOf('tel:')===0;var m=h.match(/[?&]subject=([^&]*)/);gtag('event',tel?'klik_telefoon':'klik_mail',{link_onderwerp:m?decodeURIComponent(m[1]):'',pagina:location.pathname});});</script>
 </head>
 <body>
@@ -392,12 +385,24 @@
                 <td>Slaat op of je de cookiemelding hebt gezien en jouw keuze</td>
                 <td>1 jaar (localStorage)</td>
               </tr>
+              <tr class="cookie-row">
+                <td><code style="font-size:.8125rem;background:rgba(45,110,94,.08);padding:.125rem .375rem;border-radius:.25rem;color:#2D6E5E;">_ga</code></td>
+                <td>Analytisch (Google Analytics)</td>
+                <td>Onderscheidt bezoekers, zodat we zien welke pagina's worden gelezen. Alleen na jouw toestemming.</td>
+                <td>2 jaar</td>
+              </tr>
+              <tr class="cookie-row">
+                <td><code style="font-size:.8125rem;background:rgba(45,110,94,.08);padding:.125rem .375rem;border-radius:.25rem;color:#2D6E5E;">_ga_D0EC03F60S</code></td>
+                <td>Analytisch (Google Analytics)</td>
+                <td>Houdt het bezoek bij voor de statistieken. Alleen na jouw toestemming.</td>
+                <td>2 jaar</td>
+              </tr>
             </tbody>
           </table>
         </div>
 
         <div class="prose-section">
-          <p>Wij gebruiken geen tracking-cookies, advertentiecookies of analytische cookies die persoonsgegevens verwerken. Er zijn geen cookies van derde partijen actief op onze website.</p>
+          <p>Analytische cookies van Google Analytics plaatsen we alleen als je in de cookiemelding op Accepteren klikt. Daarmee zien we welke pagina's bezoekers gebruiken; we gebruiken ze niet voor advertenties. Weiger je, dan wordt Google Analytics niet geladen.</p>
         </div>
       </div>
 
@@ -431,10 +436,10 @@
             <div class="flex items-start justify-between gap-4">
               <div>
                 <p class="font-semibold text-steel-dark text-sm mb-1.5" style="font-family:'DM Serif Display',serif;">Analytische cookies</p>
-                <p class="text-sm" style="color:#64748b;line-height:1.65;">Wij maken momenteel geen gebruik van analytische cookies. Mocht dit in de toekomst veranderen, dan vragen wij jouw toestemming.</p>
+                <p class="text-sm" style="color:#64748b;line-height:1.65;">Google Analytics, alleen na jouw toestemming. <button type="button" onclick="try{localStorage.removeItem('cookie_consent')}catch(e){};location.reload();" style="color:#2D6E5E;text-decoration:underline;background:none;border:none;padding:0;cursor:pointer;font:inherit;">Keuze wijzigen</button></p>
               </div>
               <div class="toggle-wrap" style="padding-top:.125rem;">
-                <div class="toggle-track disabled" id="analytics-toggle" aria-label="Analytische cookies, niet beschikbaar">
+                <div class="toggle-track disabled" id="analytics-toggle" aria-label="Analytische cookies, via de cookiemelding">
                   <div class="toggle-thumb"></div>
                 </div>
               </div>
@@ -617,5 +622,39 @@
     makeAccordion('artikelen-accordion-trigger','artikelen-accordion-panel');
   })();
 </script>
+<!-- COOKIE CONSENT BANNER -->
+<div id="cookie-banner" style="display:none;position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:10000;width:calc(100% - 2rem);max-width:680px;">
+  <div style="background:rgba(14,28,42,.97);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.10);border-radius:1rem;padding:1.25rem 1.5rem;box-shadow:0 8px 32px rgba(0,0,0,.35),0 2px 8px rgba(0,0,0,.25);">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;">
+      <div style="flex:1;min-width:200px;">
+        <p style="font-size:.9375rem;font-weight:600;color:#e2e8f0;margin:0 0 .375rem;font-family:'DM Serif Display',serif;">Wij gebruiken cookies</p>
+        <p style="font-size:.8125rem;color:rgba(255,255,255,.50);line-height:1.6;margin:0;">Functionele cookies voor je themavoorkeur. Met jouw toestemming ook Google Analytics, om te zien welke pagina's bezoekers helpen. Geen advertenties. <a href="/cookiebeleid/" style="color:#3D8A73;text-decoration:none;" onmouseenter="this.style.textDecoration='underline'" onmouseleave="this.style.textDecoration='none'">Meer info</a></p>
+      </div>
+      <div style="display:flex;align-items:center;gap:.625rem;flex-shrink:0;padding-top:.125rem;">
+        <button id="cookie-reject" style="background:transparent;border:1px solid rgba(255,255,255,.20);color:rgba(255,255,255,.60);padding:.45rem 1rem;border-radius:.5rem;font-size:.8125rem;font-weight:500;cursor:pointer;transition:border-color .18s,color .18s;" onmouseenter="this.style.borderColor='rgba(255,255,255,.40)';this.style.color='rgba(255,255,255,.85)'" onmouseleave="this.style.borderColor='rgba(255,255,255,.20)';this.style.color='rgba(255,255,255,.60)'">Weigeren</button>
+        <button id="cookie-accept" style="background:#2D6E5E;border:none;color:#fff;padding:.45rem 1.25rem;border-radius:.5rem;font-size:.8125rem;font-weight:500;cursor:pointer;transition:background .18s,transform .18s;" onmouseenter="this.style.background='#1E4D42';this.style.transform='translateY(-1px)'" onmouseleave="this.style.background='#2D6E5E';this.style.transform='translateY(0)'">Accepteren</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var banner = document.getElementById('cookie-banner');
+    var consent = localStorage.getItem('cookie_consent');
+    if (!consent && banner) {
+      setTimeout(function() { banner.style.display = 'block'; }, 800);
+    }
+    function hideBanner(choice) {
+      localStorage.setItem('cookie_consent', choice);
+      if (banner) { banner.style.opacity = '0'; banner.style.transform = 'translateX(-50%) translateY(8px)'; banner.style.transition = 'opacity .3s,transform .3s'; setTimeout(function(){ banner.style.display = 'none'; }, 320); }
+    }
+    var acceptBtn = document.getElementById('cookie-accept');
+    var rejectBtn = document.getElementById('cookie-reject');
+    if (acceptBtn) acceptBtn.addEventListener('click', function() { hideBanner('accepted'); if (typeof iiLoadGA === 'function') iiLoadGA(); });
+    if (rejectBtn) rejectBtn.addEventListener('click', function() { hideBanner('rejected'); });
+  })();
+</script>
+
 </body>
 </html>
