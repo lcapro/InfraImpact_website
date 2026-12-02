@@ -12,6 +12,13 @@ InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscycl
 - Training en kennisoverdracht MKI en LCA
 - Milieupeil (https://milieupeil.nl): EPD Database van InfraImpact om EPD's in te laden, te toetsen aan MKI-eisen en te vergelijken
 
+## Kerngegevens
+
+- Meer dan 120 MKI-projecten uitgevoerd
+- Door Stichting NMD erkend als LCA-opsteller en -toetser
+- Betrokken van aanbesteding en gunning tot uitvoering en oplevering
+- Reactie op een aanvraag binnen 1 werkdag; werken met vaste prijs of op regie
+
 ## Voor wie
 
 - Aannemers in de GWW-sector die MKI-scores willen verlagen bij aanbestedingen
