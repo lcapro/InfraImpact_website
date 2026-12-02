@@ -208,6 +208,26 @@
             </div>
           </div>
         </div>
+        <!-- nav-diensten-v1 -->
+        <div class="nav-dropdown-wrap" id="diensten-dropdown">
+          <button class="nav-link-pill nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false" id="diensten-trigger">Diensten <svg class="nav-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown-panel" id="diensten-panel" role="menu">
+            <div>
+              <div class="nav-dropdown-col-label">Aannemers</div>
+              <a href="/diensten/mki-aanbesteding/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">MKI voor je inschrijving</div><div class="nav-dropdown-item-desc">Rekenen en varianten bij een tender</div></a>
+              <a href="/diensten/mki-berekening/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">MKI-berekening laten maken</div><div class="nav-dropdown-item-desc">Voor ontwerp, tender en uitvoering</div></a>
+              <a href="/diensten/co2-berekening/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">CO2-berekening</div><div class="nav-dropdown-item-desc">CO2 uit dezelfde LCA als de MKI</div></a>
+              <a href="/diensten/dubocalc/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">DuboCalc</div><div class="nav-dropdown-item-desc">Modelleren en controleren</div></a>
+            </div>
+            <div class="nav-dropdown-divider"></div>
+            <div>
+              <div class="nav-dropdown-col-label">Producenten</div>
+              <a href="/diensten/epd-opstellen/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">EPD opstellen</div><div class="nav-dropdown-item-desc">Voor je bouwproduct of GWW-materiaal</div></a>
+              <a href="/diensten/lca-toetsing-nmd/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">LCA-toetsing NMD</div><div class="nav-dropdown-item-desc">Erkend toetser voor de NMD</div></a>
+              <a href="/diensten/lca-advies/" class="nav-dropdown-item" role="menuitem"><div class="nav-dropdown-item-title">LCA laten maken</div><div class="nav-dropdown-item-desc">Levenscyclusanalyse en advies</div></a>
+            </div>
+          </div>
+        </div>
         <div class="nav-dropdown-wrap" id="projecten-dropdown">
           <button class="nav-link-pill nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false" id="projecten-trigger">Projecten <svg class="nav-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="nav-dropdown-panel" id="projecten-panel" role="menu" style="grid-template-columns:1fr;width:260px;">
@@ -280,6 +300,21 @@
           <a href="/#waarom" class="nav-link py-1.5 text-sm">Waarom ons</a>
           <a href="/#faq" class="nav-link py-1.5 text-sm">FAQ</a>
           <a href="/#contact" class="nav-link py-1.5 text-sm">Contact</a>
+        </div>
+      </div>
+      <div>
+        <button class="nav-mobile-accordion-trigger nav-link py-2 text-base w-full" id="diensten-accordion-trigger" aria-expanded="false">
+          <span>Diensten</span>
+          <svg class="nav-chevron-m" width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div id="diensten-accordion-panel" style="display:none;" class="pl-4 flex flex-col gap-2 mt-1">
+          <a href="/diensten/mki-aanbesteding/" class="nav-link py-1.5 text-sm">MKI voor je inschrijving</a>
+          <a href="/diensten/mki-berekening/" class="nav-link py-1.5 text-sm">MKI-berekening laten maken</a>
+          <a href="/diensten/co2-berekening/" class="nav-link py-1.5 text-sm">CO2-berekening</a>
+          <a href="/diensten/dubocalc/" class="nav-link py-1.5 text-sm">DuboCalc</a>
+          <a href="/diensten/epd-opstellen/" class="nav-link py-1.5 text-sm">EPD opstellen</a>
+          <a href="/diensten/lca-toetsing-nmd/" class="nav-link py-1.5 text-sm">LCA-toetsing NMD</a>
+          <a href="/diensten/lca-advies/" class="nav-link py-1.5 text-sm">LCA laten maken</a>
         </div>
       </div>
       <a href="/projecten/" class="nav-link py-2 text-base">Projecten</a>
@@ -581,5 +616,6 @@
   })();
 </script>
 
+<style>/* nav-diensten-v1 */@media(min-width:768px) and (max-width:1099px){#navbar>div:first-child .btn-primary{display:none!important}}</style><script>/* nav-diensten-v1 */(function(){var w=document.getElementById('diensten-dropdown'),b=document.getElementById('diensten-trigger'),p=document.getElementById('diensten-panel'),tm;if(w&&b&&p){function o(){clearTimeout(tm);p.classList.add('is-open');b.setAttribute('aria-expanded','true');w.dataset.open='true';}function c(){tm=setTimeout(function(){p.classList.remove('is-open');b.setAttribute('aria-expanded','false');delete w.dataset.open;},120);}w.addEventListener('mouseenter',o);w.addEventListener('mouseleave',c);b.addEventListener('click',function(){p.classList.contains('is-open')?c():o();});document.addEventListener('click',function(e){if(!w.contains(e.target)){p.classList.remove('is-open');b.setAttribute('aria-expanded','false');delete w.dataset.open;}});}var t=document.getElementById('diensten-accordion-trigger'),q=document.getElementById('diensten-accordion-panel');if(t&&q){t.addEventListener('click',function(){var op=q.style.display!=='none';q.style.display=op?'none':'flex';t.setAttribute('aria-expanded',op?'false':'true');});}})();</script>
 </body>
 </html>
