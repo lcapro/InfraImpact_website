@@ -4,7 +4,10 @@ InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscycl
 
 ## Wat InfraImpact doet
 
-- MKI-berekeningen voor GWW-projecten zoals bruggen, wegen, spoor en waterkeringen
+- MKI-berekeningen voor GWW-projecten zoals bruggen, wegen, spoor en waterkeringen: https://www.infraimpact.nl/diensten/mki-berekening/
+- MKI-berekening voor de inschrijving op een aanbesteding: https://www.infraimpact.nl/diensten/mki-aanbesteding/
+- CO2-berekeningen voor GWW-projecten, aanbestedingen en bouwproducten (uit dezelfde LCA als de MKI): https://www.infraimpact.nl/diensten/co2-berekening/
+- LCA-toetsing voor opname in de NMD, als erkend LCA-toetser: https://www.infraimpact.nl/diensten/lca-toetsing-nmd/
 - LCA-advies voor aannemers, publieke opdrachtgevers en producenten
 - EPD's opstellen conform EN 15804+A2 en NMD-eisen
 - Begeleiding bij MKI in aanbestedingen (EMVI, UAV-GC, Best Value Procurement)
@@ -35,6 +38,7 @@ InfraImpact werkt conform: Bepalingsmethode Milieuprestatie Bouwwerken, NEN-EN 1
 - Wat kost een MKI-berekening: https://www.infraimpact.nl/kennisbank/wat-kost-een-mki-berekening/
 - MKI-berekening voor je inschrijving: https://www.infraimpact.nl/diensten/mki-aanbesteding/
 - MKI-score verlagen: https://www.infraimpact.nl/kennisbank/mki-score-verlagen/
+- MKI verplicht vanaf 2027 (wetsvoorstel milieuprestatie GWW): https://www.infraimpact.nl/kennisbank/mki-verplicht-2027/
 
 ## Contact
 
@@ -45,4 +49,4 @@ Adres: Wildemanstraat 5, 5062 HA Oisterwijk
 
 ## Veel gezochte onderwerpen
 
-MKI berekening GWW, LCA adviseur infra, MKI aanbesteding, EPD EN 15804, DuboCalc GWW, MKI gunningscriterium, LCA brug, LCA wegen, MKI Rijkswaterstaat, MKI ProRail, onafhankelijk LCA bureau Nederland
+MKI berekening laten maken, MKI berekening GWW, MKI adviseur, LCA laten maken, LCA adviseur infra, CO2 berekening infra, MKI verplicht 2027, MKI aanbesteding, EPD EN 15804, DuboCalc GWW, MKI gunningscriterium, LCA brug, LCA wegen, MKI Rijkswaterstaat, MKI ProRail, onafhankelijk LCA bureau Nederland

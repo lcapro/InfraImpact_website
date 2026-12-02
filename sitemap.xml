@@ -79,13 +79,13 @@
     <loc>https://www.infraimpact.nl/diensten/mki-berekening/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/diensten/lca-advies/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/diensten/epd-opstellen/</loc>
@@ -145,7 +145,7 @@
     <loc>https://www.infraimpact.nl/kennisbank/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/lca-in-de-gww/</loc>
@@ -214,4 +214,16 @@
     <lastmod>2026-12-02</lastmod>
   </url>
 
+  <url>
+    <loc>https://www.infraimpact.nl/diensten/co2-berekening/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/kennisbank/mki-verplicht-2027/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
 </urlset>
