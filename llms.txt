@@ -21,6 +21,13 @@ InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscycl
 
 InfraImpact werkt conform: Bepalingsmethode Milieuprestatie Bouwwerken, NEN-EN 15804+A2, ISO 14044, EN 15978, NMD (Nationale Milieudatabase), EcoInvent, DuboCalc, SimaPro.
 
+## Kennisbank voor aannemers
+
+- MKI-eis in de leidraad lezen: https://www.infraimpact.nl/kennisbank/mki-eis-in-leidraad-lezen/
+- Wat kost een MKI-berekening: https://www.infraimpact.nl/kennisbank/wat-kost-een-mki-berekening/
+- MKI-berekening voor je inschrijving: https://www.infraimpact.nl/diensten/mki-aanbesteding/
+- MKI-score verlagen: https://www.infraimpact.nl/kennisbank/mki-score-verlagen/
+
 ## Contact
 
 Website: https://www.infraimpact.nl
