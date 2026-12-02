@@ -7,7 +7,7 @@
     <loc>https://www.infraimpact.nl/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
   <!-- Over ons -->
@@ -15,7 +15,7 @@
     <loc>https://www.infraimpact.nl/over-ons/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
   <!-- Projecten -->
@@ -103,7 +103,7 @@
     <loc>https://www.infraimpact.nl/diensten/mki-aanbesteding/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/diensten/dubocalc/</loc>
@@ -151,55 +151,55 @@
     <loc>https://www.infraimpact.nl/kennisbank/lca-in-de-gww/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/mki-berekeningen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/epd-en-normen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/lca-in-aanbestedingen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/mki-aanbesteding/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/dubocalc-uitleg/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/mki-score-verlagen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/verschil-lca-mki-epd/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/kennisbank/en-15804-uitgelegd/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
 </urlset>
