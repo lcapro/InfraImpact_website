@@ -44,6 +44,16 @@ InfraImpact werkt conform: Bepalingsmethode Milieuprestatie Bouwwerken, NEN-EN 1
 - MKI na gunning aantonen: https://www.infraimpact.nl/kennisbank/mki-controle-na-gunning/
 - Wat is een goede MKI-score: https://www.infraimpact.nl/kennisbank/goede-mki-score/
 
+## Projecten
+
+- Begeleiding eerste LCA, asfalt met biobased bindmiddel (Roelofs Groep): https://www.infraimpact.nl/projecten/roelofs-begeleiding-lca-biobased-asfalt/
+- Circulaire speelondergronden, aanbesteding gemeente Den Haag (Donker Groep): https://www.infraimpact.nl/projecten/donker-groep-circulaire-speelondergronden/
+- CO2-berekening A1 t/m A5 van een standaard parkeerterrein (Maas & Nienhuis civiel adviesbureau): https://www.infraimpact.nl/projecten/co2-berekening-parkeerterrein/
+- LCA-model voegovergangen (PVO): https://www.infraimpact.nl/projecten/pvo-lca-model-voegovergangen/
+- Kwaliteitsverbetering categorie 3-data GWW (Stichting NMD): https://www.infraimpact.nl/projecten/nmd-gww-categorie-3-kwaliteitsverbetering/
+- NMD GWW Perceel 6, RAW 80 en 81 (Stichting NMD): https://www.infraimpact.nl/projecten/nmd-gww-perceel-6/
+- Overzicht: https://www.infraimpact.nl/projecten/
+
 ## Contact
 
 Website: https://www.infraimpact.nl

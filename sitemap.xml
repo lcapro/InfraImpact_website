@@ -23,7 +23,7 @@
     <loc>https://www.infraimpact.nl/projecten/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-06-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://www.infraimpact.nl/projecten/bruggen/</loc>
@@ -72,6 +72,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <lastmod>2026-06-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/projecten/roelofs-begeleiding-lca-biobased-asfalt/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/projecten/co2-berekening-parkeerterrein/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://www.infraimpact.nl/projecten/nmd-gww-categorie-3-kwaliteitsverbetering/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <lastmod>2026-12-02</lastmod>
   </url>
 
   <!-- Diensten -->
