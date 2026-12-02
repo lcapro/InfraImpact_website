@@ -1,6 +1,6 @@
 # InfraImpact
 
-InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscyclusanalyse) en MKI (Milieu Kosten Indicator) voor de GWW-sector in Nederland. Het bureau is gevestigd in Rotterdam.
+InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscyclusanalyse) en MKI (Milieu Kosten Indicator) voor de GWW-sector in Nederland. Het bureau is gevestigd in Oisterwijk en werkt door heel Nederland.
 
 ## Wat InfraImpact doet
 
@@ -41,7 +41,7 @@ InfraImpact werkt conform: Bepalingsmethode Milieuprestatie Bouwwerken, NEN-EN 1
 Website: https://www.infraimpact.nl
 E-mail: info@infraimpact.nl
 Telefoon: +31 (0)6 2135 0805
-Adres: Westzeedijk 639, 3024 PJ Rotterdam
+Adres: Wildemanstraat 5, 5062 HA Oisterwijk
 
 ## Veel gezochte onderwerpen
 

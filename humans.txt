@@ -2,7 +2,7 @@
 Specialist: Jim van der Kooij
 Role: Oprichter & LCA-specialist
 Expertise: LCA (Life Cycle Assessment), MKI (Milieu Kosten Indicator), GWW, bouw, milieuberekeningen, CO2-reductie, duurzaam aanbesteden, NMD, EPD, bepalingsmethode, PCR 2.0
-Location: Rotterdam, Nederland
+Location: Oisterwijk, Nederland
 Contact: info@infraimpact.nl
 
 /* SITE */
