@@ -243,6 +243,7 @@
     gtag('js', new Date());
     gtag('config', 'G-D0EC03F60S');
   </script>
+  <script>/* lead-tracking-v1: mail- en telefoonklikken naar GA4 */document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"],a[href^="tel:"]'):null;if(!a||typeof gtag!=='function')return;var h=a.getAttribute('href');var tel=h.indexOf('tel:')===0;var m=h.match(/[?&]subject=([^&]*)/);gtag('event',tel?'klik_telefoon':'klik_mail',{link_onderwerp:m?decodeURIComponent(m[1]):'',pagina:location.pathname});});</script>
 </head>
 <body>
 
