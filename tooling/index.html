@@ -6,14 +6,14 @@
   <title>Tooling voor LCA & MKI | InfraImpact</title>
   <link rel="icon" type="image/png" href="/brand_assets/infra_impact-icoon.png" />
   <link rel="apple-touch-icon" href="/brand_assets/infra_impact-icoon.png" />
-  <meta name="description" content="Gratis tools voor LCA en MKI professionals. Upload EPD's en controleer direct of ze voldoen aan de MKI-eisen van jouw uitvraag." />
-  <meta name="keywords" content="EPD checker, MKI toetsing, LCA tool, PCR 2.0, GWW tooling, milieuberekening software" />
+  <meta name="description" content="Milieupeil, de EPD-database van InfraImpact: EPD's uploaden, inlezen, vergelijken en exporteren naar Excel. Voor aannemers, adviseurs en producenten in de GWW." />
+  <meta name="keywords" content="Milieupeil, EPD database, EPD vergelijken, MKI, LCA tool, GWW tooling" />
   <link rel="canonical" href="https://www.infraimpact.nl/tooling/" />
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.infraimpact.nl/tooling/" />
   <meta property="og:title" content="Tooling voor LCA & MKI | InfraImpact" />
-  <meta property="og:description" content="Gratis tools voor LCA en MKI professionals. Upload EPD's en controleer direct of ze voldoen aan de MKI-eisen van jouw uitvraag." />
+  <meta property="og:description" content="Milieupeil, de EPD-database van InfraImpact: EPD's uploaden, inlezen, vergelijken en exporteren naar Excel. Voor aannemers, adviseurs en producenten in de GWW." />
   <meta property="og:image" content="https://www.infraimpact.nl/brand_assets/infra_impact.png" />
   <meta property="og:locale" content="nl_NL" />
   <meta property="og:site_name" content="InfraImpact" />
@@ -29,11 +29,6 @@
   <script>
     tailwind.config={darkMode:'class',theme:{extend:{colors:{teal:{DEFAULT:'#2D6E5E',dark:'#1E4D42',light:'#3D8A73',faint:'#EAF3F0'},steel:{DEFAULT:'#3B6080',dark:'#273F54',light:'#4E7A9E',faint:'#EDF2F7'}},fontFamily:{display:['"DM Serif Display"','Georgia','serif'],body:['Inter','system-ui','sans-serif']}}}}
   </script>
-  <!-- pdf.js for reading EPD PDFs -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-  <script>if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';</script>
-  <!-- SheetJS for Excel export -->
-  <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
   <!-- Supabase -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.46.1/dist/umd/supabase.min.js"></script>
 
@@ -260,7 +255,7 @@
     {
       "@type": "WebPage",
       "name": "Tooling voor LCA & MKI | InfraImpact",
-      "description": "Gratis tools voor LCA en MKI professionals. Upload EPDs en controleer direct of ze voldoen aan de MKI-eisen van jouw uitvraag.",
+      "description": "Milieupeil, de EPD-database van InfraImpact: EPDs uploaden, inlezen, vergelijken en exporteren naar Excel. Voor aannemers, adviseurs en producenten in de GWW.",
       "url": "https://www.infraimpact.nl/tooling/",
       "publisher": {
         "@type": "Organization",
@@ -274,15 +269,11 @@
       },
       "mainEntity": {
         "@type": "SoftwareApplication",
-        "name": "EPD Checker",
+        "name": "Milieupeil",
+        "url": "https://milieupeil.nl",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "EUR"
-        },
-        "description": "Upload EPDs en controleer direct of ze voldoen aan de MKI-eisen van jouw uitvraag."
+        "description": "Centrale EPD-database: EPDs inladen, opslaan, analyseren en vergelijken."
       }
     },
     {
@@ -307,7 +298,7 @@
   </script>
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Tooling voor LCA & MKI | InfraImpact" />
-  <meta name="twitter:description" content="Gratis tools voor LCA en MKI professionals. Upload EPD's en controleer direct of ze voldoen aan de MKI-eisen van jouw uitvraag." />
+  <meta name="twitter:description" content="Milieupeil, de EPD-database van InfraImpact: EPD's uploaden, inlezen, vergelijken en exporteren naar Excel. Voor aannemers, adviseurs en producenten in de GWW." />
   <meta name="twitter:image" content="https://www.infraimpact.nl/brand_assets/infra_impact.png" />
   <script>/* ga-consent-v1: GA4 laadt pas na toestemming */window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}function iiLoadGA(){if(window.iiGA)return;window.iiGA=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-D0EC03F60S';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-D0EC03F60S');}try{if(localStorage.getItem('cookie_consent')==='accepted')iiLoadGA();}catch(e){}</script>
   <script>/* lead-tracking-v1: mail- en telefoonklikken naar GA4 */document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href^="mailto:"],a[href^="tel:"]'):null;if(!a||typeof gtag!=='function')return;var h=a.getAttribute('href');var tel=h.indexOf('tel:')===0;var m=h.match(/[?&]subject=([^&]*)/);gtag('event',tel?'klik_telefoon':'klik_mail',{link_onderwerp:m?decodeURIComponent(m[1]):'',pagina:location.pathname});});</script>
@@ -487,7 +478,7 @@
     <div class="max-w-2xl">
       <div class="section-label mb-5">Tools</div>
       <h1 class="heading-xl text-5xl md:text-6xl text-steel-dark mb-6">Slimmer werken<br/>met <em class="not-italic" style="color:#2D6E5E;">MKI & LCA</em></h1>
-      <p class="text-lg text-slate-600 max-w-xl" style="line-height:1.75;">Praktische tools voor aannemers, adviseurs en opdrachtgevers. Gratis te gebruiken, direct resultaat.</p>
+      <p class="text-lg text-slate-600 max-w-xl" style="line-height:1.75;">Praktische tools voor aannemers, adviseurs en producenten, ontwikkeld vanuit de dagelijkse MKI-praktijk.</p>
     </div>
   </div>
 </section>
@@ -495,79 +486,6 @@
 
 <!-- ══════════ MAIN CONTENT ══════════ -->
 <main class="max-w-7xl mx-auto px-6 lg:px-10 pb-24 space-y-16">
-
-
-  <!-- ── EPD CHECKER ── -->
-  <section id="epd-checker">
-    <div class="flex flex-wrap items-center gap-3 mb-2">
-      <span class="tool-badge badge-free">
-        <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M8 1l1.5 4.5H15l-4 3 1.5 5L8 11l-4.5 2.5L5 8.5 1 5.5h5z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-        Gratis
-      </span>
-    </div>
-    <h2 class="heading-lg text-3xl md:text-4xl text-steel-dark mb-3">EPD Checker</h2>
-    <p class="text-slate-500 max-w-2xl mb-10" style="line-height:1.75;">Upload één of meerdere EPD's (PDF) en toets ze direct aan de uniforme MKI-plafondwaarden van het NPDW (PCR 2.0). Exporteer de resultaten als Excel voor gebruik in rapporten of aanbestedingen.</p>
-
-    <div class="space-y-6">
-
-      <!-- MKI-plafondwaarden tabel (full width) -->
-      <div class="tool-card">
-        <div class="flex items-center justify-between mb-4 gap-4 flex-wrap">
-          <div>
-            <div class="font-semibold text-steel-dark mb-0.5" style="font-family:'DM Serif Display',serif;font-size:1.1rem;">MKI-plafondwaarden (NPDW 2025, PCR 2.0)</div>
-            <div class="text-xs text-slate-500">Uniforme MKI-eisen per asfaltsoort. Geselecteerd jaar wordt gehighlight.</div>
-          </div>
-          <div class="flex items-center gap-3">
-            <label class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Toetsjaar</label>
-            <select id="year-target" class="form-input form-select" style="width:auto;padding:.45rem 2.25rem .45rem .875rem;font-size:.875rem;">
-              <option>2022</option>
-              <option>2024</option>
-              <option selected>2026</option>
-              <option>2028</option>
-              <option>2030</option>
-            </select>
-          </div>
-        </div>
-        <div class="overflow-x-auto rounded-xl border" style="border-color:rgba(45,110,94,.10);">
-          <table id="eisen-table" class="eisen-table w-full"></table>
-        </div>
-      </div>
-
-      <!-- Upload zone (full width) -->
-      <div class="tool-card">
-        <div class="font-semibold text-steel-dark mb-4" style="font-family:'DM Serif Display',serif;font-size:1.1rem;">Upload EPD's</div>
-        <div id="epd-drop" class="upload-zone py-10 text-center">
-          <input id="epd-files" type="file" accept=".pdf,application/pdf" multiple class="upload-input" />
-          <div class="pointer-events-none">
-            <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl mb-3" style="background:rgba(45,110,94,.10);">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 16V8m-4 4l4-4 4 4" stroke="#2D6E5E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 16.5A3.5 3.5 0 0017.5 10H16A6 6 0 106 16.5" stroke="#2D6E5E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <p class="font-medium text-steel-dark mb-1">Sleep EPD-PDF's hierheen of klik om te kiezen</p>
-            <p class="text-sm text-slate-500">Meerdere bestanden tegelijk toegestaan</p>
-          </div>
-        </div>
-
-        <!-- EPD cards -->
-        <div id="epd-list" class="space-y-4 mt-4"></div>
-
-        <!-- Actions -->
-        <div class="flex flex-wrap items-center gap-3 mt-5 pt-5 border-t" style="border-color:rgba(45,110,94,.10);">
-          <button id="run-checks" type="button" class="btn-primary" disabled>
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Controleer EPD's
-          </button>
-          <button id="export-excel" type="button" class="btn-secondary" disabled>
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3 12l3-4 2 3 3-5 3 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="1" y="1" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.3"/></svg>
-            Exporteer Excel
-          </button>
-          <button id="clear-all" type="button" class="btn-secondary" style="border-color:rgba(220,38,38,.2);color:#991b1b;background:rgba(220,38,38,.05);" disabled>Wis alles</button>
-        </div>
-      </div>
-
-      <!-- Results -->
-      <div id="results" class="space-y-3"></div>
-    </div>
-  </section>
 
 
   <!-- ── EPD DATABASE TEASER ── -->
@@ -584,12 +502,10 @@
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       <!-- Free tier -->
       <div class="tool-card" style="border-color:rgba(45,110,94,.15);">
-        <div class="tool-badge badge-free mb-4">Gratis</div>
         <h3 class="font-semibold text-steel-dark mb-3" style="font-family:'DM Serif Display',serif;font-size:1.05rem;">Basis</h3>
         <ul class="space-y-2 text-sm text-slate-600" style="line-height:1.65;">
           <li class="flex items-start gap-2"><svg class="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4" stroke="#2D6E5E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>EPD's uploaden en inlezen</li>
           <li class="flex items-start gap-2"><svg class="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4" stroke="#2D6E5E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>Exporteren naar Excel</li>
-          <li class="flex items-start gap-2"><svg class="flex-shrink-0 mt-0.5" width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8l3.5 3.5L13 4" stroke="#2D6E5E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>MKI-toetsing per EPD</li>
         </ul>
       </div>
       <!-- Paid features -->
@@ -846,387 +762,6 @@
   applyTheme(isDark());
 })();
 
-
-// ── EPD Checker App ──
-(function(){
-  // ── Data ──
-  var JAREN = [2022,2024,2026,2028,2030];
-  var PLAFONDS = {
-    "AC surf":[9.9,9.1,8.2,7.5,6.7],
-    "AC surf, minimaal 30% PR":[8.6,6.9,6.2,5.6,5.1],
-    "AC surf met gemodificeerd bitumen":[11.6,10.6,9.5,8.7,7.9],
-    "AC surf, minimaal 30% PR met gemodificeerd bitumen":[9.9,7.4,7.1,6.7,6.4],
-    "AC surf rood":[22.1,17.7,17.0,16.4,15.8],
-    "AC bin/base, minimaal 50% PR":[4.9,4.5,4.1,3.6,3.1],
-    "AC bin/base, minimaal 50% PR met gemodificeerd bitumen":[5.5,5.1,4.6,4.1,3.6],
-    "AC bin/base minimaal 60% PR":[null,3.9,3.5,3.2,2.9],
-    "SMA 8-11":[10.8,8.7,7.9,7.3,6.7],
-    "SMA 8-11 met gemodificeerd bitumen":[12.8,11.8,10.7,10.0,9.2],
-    "SMA 8-11 minimaal 30% PR":[null,7.2,6.5,5.9,5.4],
-    "SMA 5":[12.0,11.9,11.7,10.7,9.8],
-    "SMA geluidsreducerende deklaag (op basis van 8G+)":[13.2,13.1,12.9,11.8,10.8],
-    "SMA rood":[null,18.5,18.2,17.5,16.8],
-    "ZOAB regulier":[9.8,8.8,7.7,6.3,4.9],
-    "ZOAB regulier+ / DZOAB":[10.5,9.5,8.4,7.0,5.6],
-    "DZOAB, minimaal 30% PR":[8.8,8.8,7.8,6.5,5.2],
-    "2L ZOAB toplaag met gemodificeerd bitumen":[12.7,12.6,12.4,10.6,8.7],
-    "2L ZOAB onderlaag":[10.3,9.3,8.3,7.1,5.8],
-    "2L ZOAB onderlaag, minimaal 30% PR":[8.7,8.4,7.8,6.7,5.5]
-  };
-  var A4C4 = {
-    "AC surf":1.34,"AC surf, minimaal 30% PR":1.34,"AC surf met gemodificeerd bitumen":1.34,
-    "AC surf, minimaal 30% PR met gemodificeerd bitumen":1.34,"AC surf rood":1.38,
-    "AC bin/base, minimaal 50% PR":1.32,"AC bin/base, minimaal 50% PR met gemodificeerd bitumen":1.32,
-    "AC bin/base minimaal 60% PR":1.32,"SMA 8-11":1.38,"SMA 8-11 met gemodificeerd bitumen":1.38,
-    "SMA 8-11 minimaal 30% PR":1.38,"SMA 5":1.40,"SMA geluidsreducerende deklaag (op basis van 8G+)":1.40,
-    "SMA rood":1.38,"ZOAB regulier":1.96,"ZOAB regulier+ / DZOAB":1.80,"DZOAB, minimaal 30% PR":1.80,
-    "2L ZOAB toplaag met gemodificeerd bitumen":1.80,"2L ZOAB onderlaag":1.80,
-    "2L ZOAB onderlaag, minimaal 30% PR":1.80
-  };
-
-  // ── Helpers ──
-  function fmt(n){ return (typeof n!=='number'||isNaN(n)) ? '-' : n.toFixed(2).replace('.',','); }
-  function toast(msg, ok){
-    var t = document.getElementById('toast');
-    t.textContent = msg; t.style.background = ok!==false ? '#1E4D42' : '#991b1b';
-    t.style.display = 'block';
-    clearTimeout(t._timer);
-    t._timer = setTimeout(function(){ t.style.display='none'; }, 2800);
-  }
-  function parseNum(s){
-    if(!s && s!==0) return NaN;
-    var str = String(s).trim().replace(/\u202F/g,'').replace(/\u00A0/g,'');
-    str = str.replace(/\u2212/g,'-');
-    if(str.includes(',') && /[Ee][+\-]?\d+$/.test(str)) str=str.replace(',','.');
-    else if(str.includes(',') && !str.includes('.')) str=str.replace(',','.');
-    str = str.replace(/[^0-9eE+\-.]/g,'');
-    var n = Number(str);
-    return isFinite(n) ? n : NaN;
-  }
-
-  // ── Eisen tabel ──
-  function buildEisenTable(){
-    var tbl = document.getElementById('eisen-table');
-    var jaar = parseInt(document.getElementById('year-target').value);
-    var jIdx = JAREN.indexOf(jaar);
-    tbl.innerHTML = '';
-    var hdr = document.createElement('tr');
-    hdr.innerHTML = '<th>Asfaltsoort</th>' + JAREN.map(function(y){
-      return '<th class="'+(y===jaar?'year-highlight':'')+'">' + y + '</th>';
-    }).join('') + '<th>A4-C4</th>';
-    tbl.appendChild(hdr);
-    Object.keys(PLAFONDS).forEach(function(mix){
-      var tr = document.createElement('tr');
-      var cells = '<td>' + mix + '</td>';
-      PLAFONDS[mix].forEach(function(v, i){
-        var cls = (JAREN[i]===jaar ? 'year-highlight' : '');
-        cells += '<td class="'+cls+'">' + (v==null?'-':fmt(v)) + '</td>';
-      });
-      cells += '<td>' + fmt(A4C4[mix]) + '</td>';
-      tr.innerHTML = cells;
-      tbl.appendChild(tr);
-    });
-  }
-  buildEisenTable();
-  document.getElementById('year-target').addEventListener('change', function(){
-    buildEisenTable();
-    state.epds.forEach(function(epd){ if(epd.recalc) epd.recalc(); });
-  });
-
-  // ── State ──
-  var state = { epds: [], resultRows: [] };
-
-  var runBtn = document.getElementById('run-checks');
-  var excelBtn = document.getElementById('export-excel');
-  var clearBtn = document.getElementById('clear-all');
-
-  // ── PDF parsing ──
-  async function waitPdf(){ while(!window.pdfjsLib){ await new Promise(r=>setTimeout(r,120)); } }
-  async function pdfToText(file){
-    await waitPdf();
-    var buf = await file.arrayBuffer();
-    var pdf = await pdfjsLib.getDocument({data:buf}).promise;
-    var text = '';
-    for(var p=1; p<=Math.min(8, pdf.numPages); p++){
-      var page = await pdf.getPage(p);
-      var content = await page.getTextContent();
-      text += '\n' + content.items.map(function(it){ return it.str; }).join(' ');
-    }
-    return text;
-  }
-
-  function normMinus(s){ return s ? String(s).replace(/\u2212/g,'-') : s; }
-  function looksNum(s){
-    if(!s) return false;
-    var v = normMinus(String(s)).trim();
-    return /[Ee][+\-]?\d+/.test(v) || /[,.]/.test(v) || /^-?\d{2,}$/.test(v);
-  }
-  function extractECI(txt){
-    var t = txt.replace(/\s+/g,' ');
-    var re = /(ECI|MKI)\s*euro\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)\s+([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)/i;
-    var m = t.match(re);
-    if(!m) return null;
-    if(!looksNum(m[5]) || !looksNum(m[6])) return null;
-    return { a13: parseNum(m[5]), d: parseNum(m[6]) };
-  }
-  function extractLabeled(txt){
-    var t = txt.replace(/\s+/g,' ');
-    var a13m = t.match(/\bA1\s*[---]\s*A3\b[^\d\-]*([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)/i);
-    var dm = t.match(/\bD\b[^\d\-]*([\-]?\d[\d.,]*(?:[Ee][+\-]?\d+)?)/i);
-    var a13Raw = a13m?.[1]||'', dRaw = dm?.[1]||'';
-    if(!looksNum(a13Raw)) a13Raw='';
-    if(!looksNum(dRaw)) dRaw='';
-    var a13 = a13Raw ? parseNum(a13Raw) : NaN;
-    var d = dRaw ? parseNum(dRaw) : NaN;
-    if(!isNaN(a13)||!isNaN(d)) return {a13,d};
-    return null;
-  }
-  async function parseEpd(file){
-    var text = await pdfToText(file);
-    var product = file.name.replace(/\.pdf$/i,'');
-    var a13=NaN, d=NaN;
-    var eci = extractECI(text);
-    if(eci){ a13=eci.a13; d=eci.d; }
-    if(isNaN(a13)||isNaN(d)){
-      var lab = extractLabeled(text);
-      if(lab){ if(isNaN(a13)) a13=lab.a13; if(isNaN(d)) d=lab.d; }
-    }
-    var mixHint = detectMix(text + ' ' + file.name);
-    return { product, a13, d, mixHint, text };
-  }
-
-  function detectPR(t){
-    if(/\bminimaal\s*60\s*%?\s*(pr|ka)\b/i.test(t)||/\b(60\s*%?\s*(pr|ka)|(pr|ka)\s*%?\s*60)\b/i.test(t)) return 60;
-    if(/\bminimaal\s*50\s*%?\s*(pr|ka)\b/i.test(t)||/\b(50\s*%?\s*(pr|ka)|(pr|ka)\s*%?\s*50)\b/i.test(t)) return 50;
-    if(/\bminimaal\s*30\s*%?\s*(pr|ka)\b/i.test(t)||/\b(30\s*%?\s*(pr|ka)|(pr|ka)\s*%?\s*30)\b/i.test(t)) return 30;
-    return null;
-  }
-  function detectMix(src){
-    if(!src) return '';
-    var t = src.toLowerCase().replace(/[._]/g,' ');
-    var gemod = /gemod|pmb|sfb|sbs|polymer/i.test(t);
-    var rood = /\brood\b|clobred|penbitumen/i.test(t);
-    var pr = detectPR(t);
-
-    if(/\b2\s*l\b.*\bzoab\b|\bzoab\b.*\b2\s*l\b/i.test(t)){
-      var onder = /onderlaag/i.test(t);
-      return onder ? (pr>=30 ? '2L ZOAB onderlaag, minimaal 30% PR' : '2L ZOAB onderlaag') : '2L ZOAB toplaag met gemodificeerd bitumen';
-    }
-    if(/dzoab|zoab\s*regulier\+/.test(t)) return pr>=30 ? 'DZOAB, minimaal 30% PR' : 'ZOAB regulier+ / DZOAB';
-    if(/\bzoab\b/.test(t)) return 'ZOAB regulier';
-    if(/8g\+?|geluidsreducer/i.test(t)) return 'SMA geluidsreducerende deklaag (op basis van 8G+)';
-    if(/\bsma\b/.test(t)){
-      if(rood) return 'SMA rood';
-      if(/sma\s*5\b/.test(t)) return 'SMA 5';
-      if(gemod) return 'SMA 8-11 met gemodificeerd bitumen';
-      return pr===30 ? 'SMA 8-11 minimaal 30% PR' : 'SMA 8-11';
-    }
-    if(/\bac\b|asfaltbeton/.test(t)){
-      var surf = /\bsurf\b/.test(t);
-      var bin = /\b(bin|base)\b/.test(t);
-      if(bin){
-        if(pr===60) return 'AC bin/base minimaal 60% PR';
-        return gemod ? 'AC bin/base, minimaal 50% PR met gemodificeerd bitumen' : 'AC bin/base, minimaal 50% PR';
-      }
-      if(rood) return 'AC surf rood';
-      if(pr) return gemod ? 'AC surf, minimaal 30% PR met gemodificeerd bitumen' : 'AC surf, minimaal 30% PR';
-      if(gemod) return 'AC surf met gemodificeerd bitumen';
-      return 'AC surf';
-    }
-    return '';
-  }
-
-  // ── Make EPD card ──
-  function makeCard(file){
-    var uid = crypto.randomUUID();
-    var card = document.createElement('div');
-    card.className = 'epd-card';
-    card.dataset.uid = uid;
-
-    card.innerHTML = `
-      <div class="flex items-start justify-between gap-3 mb-3">
-        <div class="min-w-0">
-          <div class="font-medium text-steel-dark truncate text-sm" style="max-width:300px;" title="${file.name}">${file.name}</div>
-          <div class="epd-meta text-xs text-slate-500 mt-0.5">Bezig met lezen…</div>
-        </div>
-        <div class="flex items-center gap-2 flex-shrink-0">
-          <span class="epd-status badge-pass" style="display:none;">Gereed</span>
-          <span class="epd-err" style="display:none;background:#fef2f2;color:#991b1b;border:1px solid rgba(153,27,27,.15);padding:.2rem .6rem;border-radius:.5rem;font-size:.75rem;font-weight:600;">Leesfout</span>
-          <button class="epd-del" type="button" style="color:#94a3b8;background:none;border:none;cursor:pointer;padding:.25rem;" title="Verwijderen">
-            <svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M2 4h12M5 4V2h6v2M6 7v5M10 7v5M3 4l1 10h8L13 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-        </div>
-      </div>
-      <div class="grid sm:grid-cols-3 gap-3">
-        <div>
-          <label class="block text-xs font-semibold text-slate-500 mb-1.5 uppercase tracking-wider">Asfaltsoort</label>
-          <select class="epd-mix form-input form-select text-sm">
-            <option value="">- kies asfaltsoort -</option>
-            ${Object.keys(PLAFONDS).map(m=>`<option value="${m}">${m}</option>`).join('')}
-          </select>
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-500 mb-1.5 uppercase tracking-wider">MKI A1-A3</label>
-          <input type="number" step="any" class="epd-a13 form-input text-sm" placeholder="bijv. 7.42" />
-        </div>
-        <div>
-          <label class="block text-xs font-semibold text-slate-500 mb-1.5 uppercase tracking-wider">MKI D</label>
-          <input type="number" step="any" class="epd-d form-input text-sm" placeholder="bijv. -1.30" />
-        </div>
-      </div>
-    `;
-
-    return { card, uid,
-      get mix(){ return card.querySelector('.epd-mix').value; },
-      get a13(){ return parseNum(card.querySelector('.epd-a13').value); },
-      get d(){ return parseNum(card.querySelector('.epd-d').value); },
-      status: card.querySelector('.epd-status'),
-      err: card.querySelector('.epd-err'),
-      meta: card.querySelector('.epd-meta'),
-      mixSel: card.querySelector('.epd-mix'),
-      a13In: card.querySelector('.epd-a13'),
-      dIn: card.querySelector('.epd-d'),
-      delBtn: card.querySelector('.epd-del')
-    };
-  }
-
-  // ── Add EPD ──
-  async function addEpd(file){
-    var ui = makeCard(file);
-    var list = document.getElementById('epd-list');
-    list.appendChild(ui.card);
-    runBtn.disabled = false;
-    clearBtn.disabled = false;
-
-    ui.delBtn.addEventListener('click', function(){
-      ui.card.remove();
-      state.epds = state.epds.filter(function(e){ return e.uid !== ui.uid; });
-      if(state.epds.length === 0){ runBtn.disabled=true; clearBtn.disabled=true; excelBtn.disabled=true; }
-    });
-
-    try {
-      var parsed = await parseEpd(file);
-      ui.meta.textContent = parsed.mixHint ? 'Asfaltsoort herkend' : 'Controleer asfaltsoort';
-      if(!isNaN(parsed.a13)) ui.a13In.value = parsed.a13;
-      if(!isNaN(parsed.d)) ui.dIn.value = parsed.d;
-      if(parsed.mixHint) ui.mixSel.value = parsed.mixHint;
-      ui.status.style.display = '';
-    } catch(e) {
-      ui.meta.textContent = 'PDF kon niet worden gelezen';
-      ui.err.style.display = '';
-    }
-
-    state.epds.push({ uid: ui.uid, file, ui, parsed: null });
-  }
-
-  // ── File input / drag-drop ──
-  var dropZone = document.getElementById('epd-drop');
-  var fileIn = document.getElementById('epd-files');
-
-  fileIn.addEventListener('change', function(){
-    Array.from(fileIn.files).forEach(function(f){ addEpd(f); });
-    fileIn.value = '';
-  });
-  ['dragenter','dragover'].forEach(function(ev){ dropZone.addEventListener(ev, function(e){ e.preventDefault(); dropZone.classList.add('drag-over'); }); });
-  ['dragleave','drop','dragend'].forEach(function(ev){ dropZone.addEventListener(ev, function(e){ e.preventDefault(); dropZone.classList.remove('drag-over'); }); });
-  dropZone.addEventListener('drop', function(e){
-    var files = Array.from(e.dataTransfer.files).filter(function(f){ return /\.pdf$/i.test(f.name); });
-    files.forEach(function(f){ addEpd(f); });
-  });
-
-  // ── Run checks ──
-  runBtn.addEventListener('click', function(){
-    var results = document.getElementById('results');
-    results.innerHTML = '';
-    state.resultRows = [];
-    var jaar = parseInt(document.getElementById('year-target').value);
-    var jIdx = JAREN.indexOf(jaar);
-
-    state.epds.forEach(function(epd){
-      var mix = epd.ui.mix;
-      var a13 = epd.ui.a13;
-      var d = epd.ui.d;
-      var a4 = mix ? (A4C4[mix] || NaN) : NaN;
-      var plaf = (mix && jIdx>=0) ? (PLAFONDS[mix][jIdx] || NaN) : NaN;
-      var tot = (!isNaN(a13) && !isNaN(a4) && !isNaN(d)) ? (a13 + a4 + d) : NaN;
-      var pass = !isNaN(tot) && !isNaN(plaf) && tot <= plaf;
-
-      var block = document.createElement('div');
-      block.className = mix ? (pass ? 'result-pass' : 'result-fail') : 'result-fail';
-
-      if(!mix){
-        block.innerHTML = `
-          <div class="flex items-center justify-between mb-1 gap-2">
-            <span class="font-semibold text-sm text-steel-dark">${epd.file.name}</span>
-            <span class="badge-fail">Geen asfaltsoort</span>
-          </div>
-          <p class="text-xs text-slate-500">Selecteer een asfaltsoort om te kunnen toetsen.</p>`;
-      } else {
-        var marg = (!isNaN(plaf) && !isNaN(tot)) ? (plaf - tot) : NaN;
-        block.innerHTML = `
-          <div class="flex items-center justify-between mb-3 gap-2 flex-wrap">
-            <span class="font-semibold text-sm text-steel-dark">${epd.file.name}</span>
-            <span class="${pass?'badge-pass':'badge-fail'}">${pass?'VOLDOET':'VOLDOET NIET'}</span>
-          </div>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
-            <div><div class="text-slate-500 mb-0.5">Asfaltsoort</div><div class="font-medium mono" style="font-size:.8rem;">${mix}</div></div>
-            <div><div class="text-slate-500 mb-0.5">MKI A1-A3</div><div class="font-medium mono">${fmt(a13)}</div></div>
-            <div><div class="text-slate-500 mb-0.5">MKI A4-C4</div><div class="font-medium mono">${fmt(a4)}</div></div>
-            <div><div class="text-slate-500 mb-0.5">MKI D</div><div class="font-medium mono">${fmt(d)}</div></div>
-            <div><div class="text-slate-500 mb-0.5">Totaal A-D</div><div class="font-semibold mono ${pass?'':'text-red-700'}">${fmt(tot)}</div></div>
-            <div><div class="text-slate-500 mb-0.5">Plafondwaarde ${jaar}</div><div class="font-medium mono">${fmt(plaf)}</div></div>
-            <div><div class="text-slate-500 mb-0.5">Ruimte</div><div class="font-medium mono ${marg>=0?'text-teal-700':'text-red-700'}">${fmt(marg)}</div></div>
-          </div>`;
-      }
-      results.appendChild(block);
-
-      state.resultRows.push({
-        Bestand: epd.file.name,
-        Asfaltsoort: mix||'',
-        'MKI A1-A3': isNaN(a13)?'':a13,
-        'MKI A4-C4': isNaN(a4)?'':a4,
-        'MKI D': isNaN(d)?'':d,
-        'Totaal A-D': isNaN(tot)?'':tot,
-        Plafondwaarde: isNaN(plaf)?'':plaf,
-        Ruimte: (isNaN(plaf)||isNaN(tot))?'':(plaf-tot),
-        Voldoet: !mix ? 'Geen asfaltsoort' : (pass?'Ja':'Nee'),
-        Eisenset: 'Uniforme MKI-plafondwaarden 2025 (PCR 2.0)',
-        Jaar: jaar
-      });
-    });
-
-    excelBtn.disabled = state.resultRows.length === 0;
-    if(state.resultRows.length > 0) toast('Controle klaar: ' + state.resultRows.length + ' EPD' + (state.resultRows.length>1?'s':'') + ' getoetst.');
-  });
-
-  // ── Excel export ──
-  excelBtn.addEventListener('click', function(){
-    if(!window.XLSX){ toast('SheetJS nog aan het laden, probeer opnieuw.', false); return; }
-    if(!state.resultRows.length){ toast('Geen resultaten om te exporteren.', false); return; }
-
-    var ws = XLSX.utils.json_to_sheet(state.resultRows);
-    // Column widths
-    ws['!cols'] = [{wch:35},{wch:45},{wch:12},{wch:12},{wch:10},{wch:12},{wch:14},{wch:10},{wch:12},{wch:40},{wch:6}];
-    var wb = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(wb, ws, 'EPD Toetsing');
-
-    var datum = new Date().toISOString().slice(0,10);
-    XLSX.writeFile(wb, 'EPD-toetsing-' + datum + '.xlsx');
-    toast('Excel gedownload.');
-  });
-
-  // ── Clear all ──
-  clearBtn.addEventListener('click', function(){
-    document.getElementById('epd-list').innerHTML = '';
-    document.getElementById('results').innerHTML = '';
-    state.epds = [];
-    state.resultRows = [];
-    runBtn.disabled = true;
-    excelBtn.disabled = true;
-    clearBtn.disabled = true;
-  });
-
-})();
 </script>
 
 <script>
