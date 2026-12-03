@@ -29,8 +29,6 @@
   <script>
     tailwind.config={darkMode:'class',theme:{extend:{colors:{teal:{DEFAULT:'#2D6E5E',dark:'#1E4D42',light:'#3D8A73',faint:'#EAF3F0'},steel:{DEFAULT:'#3B6080',dark:'#273F54',light:'#4E7A9E',faint:'#EDF2F7'}},fontFamily:{display:['"DM Serif Display"','Georgia','serif'],body:['Inter','system-ui','sans-serif']}}}}
   </script>
-  <!-- Supabase -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.46.1/dist/umd/supabase.min.js"></script>
 
   <style>
     *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -159,94 +157,6 @@
     html.dark section[style]{background:#0D1B26!important}html.dark .filter-bar{background:rgba(13,27,38,.96)!important}
   </style>
 
-  <style>
-  /* ── Wachtlijst Modal ── */
-  @keyframes wl-fade  { from{opacity:0}              to{opacity:1} }
-  @keyframes wl-slide { from{opacity:0;transform:scale(.96) translateY(14px)} to{opacity:1;transform:scale(1) translateY(0)} }
-
-  #epd-waitlist-overlay {
-    display:none; position:fixed; inset:0; z-index:300;
-    background:rgba(13,27,38,.55); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
-    align-items:center; justify-content:center; padding:1.25rem;
-  }
-  #epd-waitlist-overlay.wl-open {
-    display:flex; animation:wl-fade .18s ease forwards;
-  }
-  #epd-waitlist-card {
-    background:#fff; border-radius:1.75rem; width:100%; max-width:34rem;
-    max-height:90vh; overflow-y:auto;
-    box-shadow:0 4px 6px rgba(13,27,38,.06),0 12px 32px rgba(13,27,38,.14),0 40px 80px rgba(13,27,38,.12);
-    animation:wl-slide .24s cubic-bezier(.34,1.56,.64,1) forwards;
-  }
-  html.dark #epd-waitlist-card { background:#162e47; }
-
-  .wl-header {
-    padding:1.75rem 1.75rem 0;
-    border-bottom:1px solid rgba(45,110,94,.10);
-    padding-bottom:1.25rem;
-  }
-  html.dark .wl-header { border-bottom-color:rgba(255,255,255,.07); }
-
-  .wl-body { padding:1.5rem 1.75rem 1.75rem; }
-
-  .wl-tag {
-    display:inline-flex; align-items:center; gap:.375rem;
-    padding:.2rem .7rem; border-radius:9999px; font-size:.7rem;
-    font-weight:700; letter-spacing:.08em; text-transform:uppercase;
-    background:rgba(45,110,94,.10); color:#2D6E5E; border:1px solid rgba(45,110,94,.2);
-    margin-bottom:.625rem;
-  }
-
-  .wl-title {
-    font-family:'DM Serif Display',serif; font-size:1.5rem;
-    color:#1a2c38; line-height:1.25; margin-bottom:.375rem;
-  }
-  html.dark .wl-title { color:#e2e8f0; }
-
-  .wl-subtitle { font-size:.875rem; color:#64748b; line-height:1.6; }
-  html.dark .wl-subtitle { color:rgba(255,255,255,.5); }
-
-  .wl-close-btn {
-    position:absolute; top:1.25rem; right:1.25rem;
-    width:2rem; height:2rem; border-radius:9999px;
-    border:1.5px solid rgba(59,96,128,.15); background:transparent;
-    display:flex; align-items:center; justify-content:center;
-    color:#64748b; cursor:pointer; transition:background .15s,color .15s;
-    font-size:1.125rem; line-height:1; flex-shrink:0;
-  }
-  .wl-close-btn:hover { background:rgba(59,96,128,.08); color:#273F54; }
-  html.dark .wl-close-btn { border-color:rgba(255,255,255,.12); color:rgba(255,255,255,.5); }
-  html.dark .wl-close-btn:hover { background:rgba(255,255,255,.07); color:#e2e8f0; }
-
-  .wl-grid { display:grid; grid-template-columns:1fr 1fr; gap:.875rem; }
-  @media(max-width:480px){ .wl-grid { grid-template-columns:1fr; } }
-
-  .wl-label { display:flex; flex-direction:column; gap:.375rem; font-size:.8125rem; font-weight:500; color:#273F54; }
-  html.dark .wl-label { color:#cbd5e1; }
-
-  .wl-input {
-    border:1.5px solid rgba(59,96,128,.18); border-radius:.5rem;
-    padding:.6rem .875rem; font-size:.875rem; color:#273F54;
-    background:#fff; outline:none; font-family:'Inter',sans-serif; width:100%;
-    transition:border-color .18s,box-shadow .18s;
-  }
-  .wl-input:focus { border-color:#2D6E5E; box-shadow:0 0 0 3px rgba(45,110,94,.10); }
-  html.dark .wl-input { background:#0f2236; border-color:rgba(255,255,255,.10); color:#e2e8f0; }
-  html.dark .wl-input:focus { border-color:#2D6E5E; box-shadow:0 0 0 3px rgba(45,110,94,.15); }
-
-  .wl-error { font-size:.8125rem; color:#b91c1c; display:none; }
-  html.dark .wl-error { color:#fca5a5; }
-
-  .wl-footer-note { font-size:.75rem; color:#94a3b8; line-height:1.5; }
-  html.dark .wl-footer-note { color:rgba(255,255,255,.35); }
-
-  /* Success state */
-  .wl-success-icon {
-    width:3rem; height:3rem; border-radius:9999px;
-    background:rgba(45,110,94,.10); display:flex; align-items:center; justify-content:center;
-    margin-bottom:1rem;
-  }
-  </style>
 
   <script type="application/ld+json">
 {
@@ -536,14 +446,10 @@
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
           <div class="font-semibold text-steel-dark mb-1" style="font-family:'DM Serif Display',serif;font-size:1.1rem;">Aan de slag met Milieupeil</div>
-          <p class="text-sm text-slate-500">Ga naar milieupeil.nl om je EPD's in te laden en te toetsen. Op de hoogte blijven van nieuwe functies? Meld je aan voor de wachtlijst.</p>
+          <p class="text-sm text-slate-500">Ga naar milieupeil.nl om je EPD's in te laden en te toetsen.</p>
         </div>
         <div class="flex flex-wrap gap-3 flex-shrink-0">
         <a href="https://milieupeil.nl" target="_blank" rel="noopener" class="btn-primary">Naar Milieupeil <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <button type="button" id="epd-waitlist-open" class="btn-secondary">
-          Aanmelden wachtlijst
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
         </div>
       </div>
     </div>
@@ -551,88 +457,6 @@
 
 </main>
 
-<!-- ══════════ WACHTLIJST MODAL ══════════ -->
-<div id="epd-waitlist-overlay" role="dialog" aria-modal="true" aria-labelledby="wl-title">
-  <div id="epd-waitlist-card" style="position:relative;">
-
-    <!-- Header -->
-    <div class="wl-header">
-      <button type="button" id="epd-waitlist-close" class="wl-close-btn" aria-label="Sluiten">
-        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-          <path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-        </svg>
-      </button>
-      <div class="wl-tag">
-        <svg width="9" height="9" viewBox="0 0 10 10" fill="none"><circle cx="5" cy="5" r="4" stroke="#2D6E5E" stroke-width="1.5"/><circle cx="5" cy="5" r="1.5" fill="#2D6E5E"/></svg>
-        EPD Database
-      </div>
-      <h2 id="wl-title" class="wl-title">Aanmelden wachtlijst</h2>
-      <p class="wl-subtitle">Laat je gegevens achter en je ontvangt een bevestiging per e-mail. We laten je als eerste weten wanneer de database beschikbaar is.</p>
-    </div>
-
-    <!-- Form state -->
-    <div id="wl-form-state" class="wl-body">
-      <form id="epd-waitlist-form" novalidate>
-        <!-- Formspree hidden fields -->
-        <input type="hidden" name="_subject" value="Nieuwe aanmelding - EPD Database wachtlijst">
-        <!-- Honeypot spam protection -->
-        <input type="text" name="_gotcha" style="display:none;" tabindex="-1" aria-hidden="true">
-
-        <div class="wl-grid" style="margin-bottom:.875rem;">
-          <label class="wl-label">
-            Voornaam
-            <input type="text" name="voornaam" autocomplete="given-name" required class="wl-input" placeholder="Jan">
-          </label>
-          <label class="wl-label">
-            Achternaam
-            <input type="text" name="achternaam" autocomplete="family-name" required class="wl-input" placeholder="de Vries">
-          </label>
-          <label class="wl-label" style="grid-column:1/-1;">
-            Bedrijf
-            <input type="text" name="bedrijf" autocomplete="organization" required class="wl-input" placeholder="Naam van jouw organisatie">
-          </label>
-          <label class="wl-label" style="grid-column:1/-1;">
-            E-mailadres
-            <input type="email" name="email" autocomplete="email" required class="wl-input" placeholder="jouw@email.nl">
-          </label>
-        </div>
-
-        <p id="wl-error" class="wl-error" role="alert" style="margin-bottom:.75rem;">Er ging iets mis. Probeer het opnieuw of mail ons op <a href="mailto:info@infraimpact.nl" style="color:#2D6E5E;text-decoration:underline;">info@infraimpact.nl</a>.</p>
-
-        <div style="display:flex;flex-direction:column;gap:.875rem;">
-          <button type="submit" id="wl-submit" class="btn-primary" style="justify-content:center;width:100%;">
-            <svg id="wl-spinner" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display:none;animation:spin 1s linear infinite;">
-              <circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,.35)" stroke-width="3"/>
-              <path d="M12 2a10 10 0 0 1 10 10" stroke="white" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-            <span id="wl-submit-label">Aanmelden</span>
-          </button>
-          <p class="wl-footer-note">Door je aan te melden ga je akkoord dat we je e-mailadres gebruiken om je te informeren over de EPD Database. Geen spam, afmelden kan altijd.</p>
-        </div>
-      </form>
-    </div>
-
-    <!-- Success state (hidden by default) -->
-    <div id="wl-success-state" class="wl-body" style="display:none; text-align:center; padding-top:2rem; padding-bottom:2.5rem;">
-      <div class="wl-success-icon" style="margin:0 auto 1rem;">
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-          <path d="M4 10l4.5 4.5L16 6" stroke="#2D6E5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <h3 style="font-family:'DM Serif Display',serif;font-size:1.25rem;color:#1a2c38;margin-bottom:.5rem;" class="html-dark-title">Aanmelding ontvangen</h3>
-      <p style="font-size:.875rem;color:#64748b;line-height:1.65;margin-bottom:1.5rem;" id="wl-success-msg">We sturen je een bevestiging per e-mail. Zodra de EPD Database beschikbaar is, laten we het je weten.</p>
-      <button type="button" id="wl-success-close" class="btn-primary" style="margin:0 auto;">
-        Sluiten
-      </button>
-    </div>
-
-  </div>
-</div>
-<style>
-  @keyframes spin { to { transform:rotate(360deg); } }
-  html.dark #wl-success-state h3 { color:#e2e8f0; }
-  html.dark #wl-success-state p  { color:rgba(255,255,255,.5); }
-</style>
 
 
 <!-- ══════════ FOOTER ══════════ -->
@@ -762,108 +586,6 @@
   applyTheme(isDark());
 })();
 
-</script>
-
-<script>
-// ── Wachtlijst Modal ──
-(function(){
-  var overlay  = document.getElementById('epd-waitlist-overlay');
-  var openBtn  = document.getElementById('epd-waitlist-open');
-  var closeBtn = document.getElementById('epd-waitlist-close');
-  var successClose = document.getElementById('wl-success-close');
-  var form     = document.getElementById('epd-waitlist-form');
-  var formState    = document.getElementById('wl-form-state');
-  var successState = document.getElementById('wl-success-state');
-  var errorEl  = document.getElementById('wl-error');
-  var submitBtn    = document.getElementById('wl-submit');
-  var submitLabel  = document.getElementById('wl-submit-label');
-  var spinner  = document.getElementById('wl-spinner');
-
-  function openModal(){
-    overlay.classList.add('wl-open');
-    document.body.style.overflow = 'hidden';
-    // focus first input after animation
-    setTimeout(function(){ var f = form.querySelector('input:not([type=hidden]):not([type=checkbox])'); if(f) f.focus(); }, 260);
-  }
-  function closeModal(){
-    overlay.classList.remove('wl-open');
-    document.body.style.overflow = '';
-  }
-
-  if(openBtn)   openBtn.addEventListener('click', openModal);
-  if(closeBtn)  closeBtn.addEventListener('click', closeModal);
-  if(successClose) successClose.addEventListener('click', closeModal);
-
-  // Close on backdrop click
-  overlay.addEventListener('click', function(e){ if(e.target === overlay) closeModal(); });
-  // Close on Escape
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('wl-open')) closeModal(); });
-
-  // Form submit
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    errorEl.style.display = 'none';
-
-    // Basic validation
-    var inputs = form.querySelectorAll('input[required]');
-    var valid = true;
-    inputs.forEach(function(inp){ if(!inp.value.trim()){ inp.focus(); valid = false; } });
-    if(!valid) return;
-
-    // Verify email format
-    var emailEl = form.querySelector('input[name="email"]');
-    if(emailEl && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value)){
-      emailEl.focus(); return;
-    }
-
-    // Set submitting state
-    submitBtn.disabled = true;
-    spinner.style.display = 'block';
-    submitLabel.textContent = 'Bezig…';
-
-    // Build form data
-    var data = new FormData(form);
-
-    fetch('https://formspree.io/f/xdaayblp', {
-      method: 'POST',
-      body: data,
-      headers: { 'Accept': 'application/json' }
-    })
-    .then(function(res){ return res.json(); })
-    .then(function(json){
-      if(json.ok){
-        formState.style.display    = 'none';
-        successState.style.display = 'block';
-        // Personalise message with first name
-        var voornaam = form.querySelector('input[name="voornaam"]').value.trim();
-        var msg = document.getElementById('wl-success-msg');
-        if(voornaam && msg){
-          msg.textContent = 'Bedankt ' + voornaam + '! We sturen je een bevestiging per e-mail. Zodra de EPD Database beschikbaar is, laten we het je weten.';
-        }
-        form.reset();
-      } else {
-        errorEl.style.display = 'block';
-      }
-    })
-    .catch(function(){
-      errorEl.style.display = 'block';
-    })
-    .finally(function(){
-      submitBtn.disabled = false;
-      spinner.style.display = 'none';
-      submitLabel.textContent = 'Aanmelden';
-    });
-  });
-
-  // Reset modal state when closed
-  overlay.addEventListener('transitionend', function(){
-    if(!overlay.classList.contains('wl-open')){
-      formState.style.display    = 'block';
-      successState.style.display = 'none';
-      errorEl.style.display = 'none';
-    }
-  });
-})();
 </script>
 
 <!-- COOKIE CONSENT BANNER -->
