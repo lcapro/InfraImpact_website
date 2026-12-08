@@ -13,7 +13,7 @@ InfraImpact is een onafhankelijk adviesbureau gespecialiseerd in LCA (levenscycl
 - Begeleiding bij MKI in aanbestedingen (EMVI, UAV-GC, Best Value Procurement)
 - DuboCalc-begeleiding en SimaPro-analyses
 - Training en kennisoverdracht MKI en LCA
-- Milieupeil (https://milieupeil.nl): EPD Database van InfraImpact om EPD's in te laden, te toetsen aan MKI-eisen en te vergelijken
+- Milieupeil (https://milieupeil.nl): EPD database voor de GWW, mede opgericht door Jim van der Kooij (los bedrijf, niet van InfraImpact), om EPD's in te laden, te toetsen aan MKI-eisen en te vergelijken
 
 ## Kerngegevens
 
